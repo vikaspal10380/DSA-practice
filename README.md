@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/vikaspal10380/DSA-practice/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/vikaspal10380/DSA-practice/tree/master/0724-find-pivot-index) |
 | [0835-image-overlap](https://github.com/vikaspal10380/DSA-practice/tree/master/0835-image-overlap) |
+| [1470-shuffle-the-array](https://github.com/vikaspal10380/DSA-practice/tree/master/1470-shuffle-the-array) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/vikaspal10380/DSA-practice/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1480-running-sum-of-1d-array](https://github.com/vikaspal10380/DSA-practice/tree/master/1480-running-sum-of-1d-array) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/vikaspal10380/DSA-practice/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
